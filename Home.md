@@ -6,7 +6,8 @@ Each meeting among the group is its own page:
 * <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-9-06-2020">9/06/2020</a>
 * <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-12-06-2020">12/06/2020</a>
 * <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting---15-06-2020">15/06/2020</a>
-* <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-16-06-2020">15/06/2020</a>
+* <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-16-06-2020">16/06/2020</a>
+* <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-18-06-2020">18/06/2020</a>
 
 Testing of the robot:
 * <a href="#">Core</a>
