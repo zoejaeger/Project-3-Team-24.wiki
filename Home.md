@@ -10,6 +10,7 @@ Each meeting among the group is its own page:
 * <a href="https://github.com/zoejaeger/Project-3-Team-24/wiki/Meeting-18-06-2020">18/06/2020</a>
 
 Testing of the robot:
+* <a href="#">General</a>
 * <a href="#">Core</a>
 * <a href="#">Completion</a>
 * <a href="#">Challenge</a>
