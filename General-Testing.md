@@ -24,11 +24,11 @@ This executes the same way upon each run of the code.
 When the robot.cpp boots up after server3.cpp has been executed, a UI will come up and ask for the user’s input. This test is to check that by entering 2 will make the code shift to the completion maze and start executing the code to complete this maze.
        
 This has the correct output each time.
-----------------------------------------------------------------------------------------------------------------------
+***
 |What is being tested|Input|Expected Output|Actual Output|
 |------------------|-------|---------------|-------------|
 |UI input to get Challenge|3|Opens to the challenge maze and starts running the challenge code.|Opens to the challenge maze and starts running the challenge code.|
 
 When the robot.cpp boots up after server3.cpp has been executed, a UI will come up and ask for the user’s input. This test is to check that by entering 3 will make the code shift to the challenge maze and start executing the code to complete this maze.
-       
+
 This has the correct output every time it is executed.
