@@ -1,9 +1,9 @@
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
 |First turn of white path|Follows line|Follows line very closely|
-|Second Turn of white Path| Follow line||
+|Second Turn of white Path| Follow line|Follows the turn closely but slightly cuts the corner|
 |Diagonal straight line|Follow path|Follows very closely|
-|Last corner of with path|Follow path|cuts slight edge of corner but gets back on track quickly|
+|Last corner of with path|Follow path|Cuts slight edge of corner but gets back on track quickly|
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
