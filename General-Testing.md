@@ -1,9 +1,11 @@
 ### General tests
 These tests apply to all three of the different mazes
-What is being tested	Input	Expected Output	Actual Output
-UI input to get Core	1	Opens to the core maze and starts running the core code.	Opens to the core maze and starts running the core code.
-UI input to get Completion	2	Opens to the completion maze and starts running the completion code.	Opens to the completion maze and starts running the completion code.
-UI input to get Challenge	3	Opens to the challenge maze and starts running the challenge code.	Opens to the challenge maze and starts running the challenge code.
+
+|What is being tested|Input|Expected Output|Actual Output|
+|------------------|-------|---------------|-------------|
+|UI input to get Core|1|Opens to the core maze and starts running the core code.|Opens to the core maze and starts running the core code.|
+|UI input to get Completion|2|Opens to the completion maze and starts running the completion code.|Opens to the completion maze and starts running the completion code.|
+|UI input to get Challenge|3|Opens to the challenge maze and starts running the challenge code.	Opens to the challenge maze and starts running the challenge code.|
 
 ------------------------------------------------------------------------------------------------------------------------------------------
 What is being tested	Input	Expected Output	Actual Output
