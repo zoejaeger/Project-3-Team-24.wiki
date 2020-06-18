@@ -9,7 +9,7 @@
 |----------------------------|----------------------|------------------|
 |First turn of white path|Follows line|Follows line very closely|
 
-After the robot.cpp has started running after the correct method has been selected in the UI the robot starts moving. It follows the with path round the first corner very closely until it has reached the vertical section afterwards.
+After the robot.cpp has started running after the correct method has been selected in the UI the robot starts moving. It follows the path round the first corner very closely until it has reached the vertical section afterwards.
     
 
 This is the expected outcome for this section.
