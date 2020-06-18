@@ -35,7 +35,7 @@ This is the expected outcome for this section.
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
-|Last corner of with path|Follow path|cuts slight edge of corner but gets back on track quickly|
+|Last corner of with path|Follow path|Cuts slight edge of corner but gets back on track quickly|
 
 After the diagonal line the robot has one turn left until completion. This is a tight turn which the robot cuts the slight corner of then is horizontal and runs straight to the finish flag.
        
