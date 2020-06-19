@@ -12,7 +12,7 @@ Completion Testing
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
-|First corner| Follow line|Cuts corner of turn|
+|First corner| Follow line|Cuts corner of turn
 After the robot.cpp has started running after the correct method has been selected in the UI the robot starts moving. It cuts the corner slightly but gets back on track quickly.
     
 
