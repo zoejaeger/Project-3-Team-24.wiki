@@ -5,6 +5,9 @@ Completion Testing
 |First junction|Turns to the right and follows the path horizontally|turns to the right by cutting the corner|
 |Second corner|Follows the right line and turns downwards|cuts the corner but ends up on the correct path facing downwards|
 |Second Junction|Turns right into the dead end| Turns right into the dead end |
+|Dead End|Turns around|Turns Around|
+|Third corner|Turn up onto the vertical path|Turns up onto the vertical path|
+|Final corner and straight to finish|Robot turns through corner and goes straight to the end|Robot cuts the corner and makes it to the end of the line|
 
 ***
 |What is being tested|Expected Output|Actual Output|
