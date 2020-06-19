@@ -12,8 +12,8 @@ Completion Testing
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
+|First corner| Follow line|Cuts corner of turn|
 
-|First corner| Follow line|Cuts corner of turn
 After the robot.cpp has started running after the correct method has been selected in the UI the robot starts moving. It cuts the corner slightly but gets back on track quickly.
     
 
@@ -21,8 +21,8 @@ This is not perfect for the desired outcome, but it is close enough at this stag
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
-
 |First junction|Turns to the right and follows the path horizontally|turns to the right by cutting the corner|
+
 Once the robot has passed the first corner it turns to the right by cutting across the corner to get to the horizontal white line. It doesn’t go down the path towards the dead end.
    
 The expected outcome was for it to follow the white line and not carry down the dead end. This means that this is the correct outcome.
@@ -38,8 +38,8 @@ This was the expected outcome, for it to reach the vertical section of white lin
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
 |Second Junction|Turns right into the dead end| Turns right into the dead end|
+
 After the robot has passed down the vertical section it turns onto the right section of white path, which is a dead end.
-   
 This is the desired outcome as the code makes it check the rightmost side of the image first. 
 ***
 |What is being tested|Expected Output|Actual Output|
