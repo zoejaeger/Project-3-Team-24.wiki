@@ -53,6 +53,7 @@ This is the expected output from the code.
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
 |Turn up |Turns up to move upwards| Turns up to move upwards but occasionally only turns 45 degrees instead of 90|
+
 The robot makes a 90 degree turn upwards after passing through the gap. However, in the process of testing it was discovered that the robot didn’t always make a 90 degree turn, occasionally it would make a 45 degree turn. This was not expected as there was no call for a 45 degree turn anywhere in the code. It is believed to be an error with the server3.cpp as the code that was executed was the exact same each execution.
   
 The output partially matched the expected output but occasionally failed due to the unknown error
