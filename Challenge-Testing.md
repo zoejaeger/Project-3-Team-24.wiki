@@ -3,7 +3,7 @@
 |Transition from white line to red wall scanning|Keeps going in a straight line|Keeps going inn a straight line|
 |First Corner|Turns downwards once it is closer to the wall|Turns downwards once it is closer to the wall |
 |Second and Third corner|Turns to the left then up | Turns to the left then up |
-|Fourth and Fifth corner|Turns to the left then down| Turns to the left then up |
+|Fourth and Fifth corner|Turns to the left then down| Turns to the left then down |
 |Turn through the gap|Turns 90 degrees to the right | Turns 90 degrees to the right but occasionally does only a 45 degree turn |
 |Turn right then up |Turns 90 degrees and then up| Turns 90 degrees and then up |
 |Turn around at top|Turns around at the top to face back down again| Turns around at the top to face back down again but occasionally crashes into the top wall|
@@ -36,7 +36,7 @@ This is the expected outcome.
 ***
 |What is being tested|Expected Output|Actual Output|
 |----------------------------|----------------------|------------------|
-|Fourth and Fifth corner|Turns to the left then down| Turns to the left then up |
+|Fourth and Fifth corner|Turns to the left then down| Turns to the left then down|
 
 After the robot has completed a U-turn at the bottom of the maze it goes upwards and does another pair of turns resulting in it moving downwards.
      
